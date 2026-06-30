@@ -1,0 +1,14 @@
+{
+  "name": "swill-chat",
+  "version": "1.0.0",
+  "description": "SWILL Messenger Application",
+  "author": "SWILL Dev",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^42.5.1",
+    "electron-builder": "^26.15.3"
+  }
+}
